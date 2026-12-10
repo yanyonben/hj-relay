@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: hj-relay
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /config.json
+    autoDeploy: true
